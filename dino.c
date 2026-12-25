@@ -1,4 +1,4 @@
-/*
+﻿/*
  * Dino Runner - a terminal clone of the Chrome offline dino game.
  * Controls: SPACE or UP arrow = jump, 'q' = quit.
  * Compile:  gcc dino.c -o dino -lncurses
@@ -159,9 +159,9 @@ int main(void) {
 
         refresh();
         if (!game_over) {
-            usleep(speed_delay);
+            napms(speed_delay / 1000);
         } else {
-            usleep(50000);
+            napms(50);
         }
     }
 
